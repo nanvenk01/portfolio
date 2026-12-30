@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nandini Venkatesh — Computer Science student at Cornell University interested in software, embedded systems, and AI.">
+  <meta name="description" content="Nandini Venkatesh — Cornell Computer Science student exploring AI systems, embedded engineering, and software infrastructure.">
   <title>Nandini Venkatesh | Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,394 +16,526 @@
 
 <body>
 
-  <!-- NAVIGATION + HERO -->
-  <header class="hero-section" id="home">
+<div class="site-shell">
 
-    <nav class="navbar">
-      <a href="#home" class="logo">NV<span>.</span></a>
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="logo">NV<span>.</span></a>
 
-      <div class="nav-links">
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="mailto:nanvenk25@gmail.com" class="nav-contact">Contact ↗</a>
-      </div>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="mailto:nanvenk25@gmail.com" class="contact-link">Let's connect ↗</a>
     </nav>
-
-    <div class="hero">
-      <div class="hero-eyebrow">
-        <span class="status-dot"></span>
-        COMPUTER SCIENCE @ CORNELL UNIVERSITY
-      </div>
-
-      <h1>
-        Building at the<br>
-        intersection of <span>software</span><br>
-        &amp; systems.
-      </h1>
-
-      <div class="hero-bottom">
-        <div class="hero-intro">
-          <p>
-            I'm Nandini, a computer science student interested in
-            building intelligent software, working close to hardware,
-            and exploring the systems that connect them.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#experience" class="button button-light">
-              Explore my work <span>↘</span>
-            </a>
-
-            <a href="https://www.linkedin.com/in/nandini-v"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="button button-outline">
-              LinkedIn ↗
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-meta">
-          <div class="meta-item">
-            <span class="meta-label">BASED BETWEEN</span>
-            <span>NEW JERSEY / ITHACA, NY</span>
-          </div>
-
-          <div class="meta-item">
-            <span class="meta-label">INTERESTED IN</span>
-            <span>SOFTWARE · EMBEDDED · AI</span>
-          </div>
-
-          <div class="meta-item">
-            <span class="meta-label">CURRENTLY</span>
-            <span>BUILDING &amp; RESEARCHING</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-bottom-line">
-        <span>PORTFOLIO — 2026</span>
-        <a href="#experience">SCROLL TO EXPLORE ↓</a>
-      </div>
-    </div>
   </header>
-
 
   <main>
 
-    <!-- EXPERIENCE -->
-    <section class="section experience-section" id="experience">
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          COMPUTER SCIENCE @ CORNELL UNIVERSITY
+        </p>
+
+        <h1>
+          Building at the<br>
+          <em>intersection</em> of<br>
+          software & systems.
+        </h1>
+
+        <p class="hero-description">
+          I'm Nandini — a computer science student interested in
+          embedded engineering, AI infrastructure, and building
+          intelligent systems that connect software to the real world.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button button-primary">
+            Explore my work ↓
+          </a>
+
+          <a href="https://www.linkedin.com/in/nandini-v"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="text-link">
+            LinkedIn ↗
+          </a>
+        </div>
+
+      </div>
+
+      <!-- STENCIL / ENGINEERING GRAPHIC -->
+      <div class="hero-art" aria-hidden="true">
+
+        <div class="stencil-frame">
+          <div class="stencil-top">
+            <span>ENGINEERING / 001</span>
+            <span>FIG. A</span>
+          </div>
+
+          <div class="stencil-circle">
+            <div class="circle-inner">
+              <span class="stencil-monogram">NV</span>
+              <span class="stencil-cross">+</span>
+            </div>
+          </div>
+
+          <div class="stencil-lines">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="stencil-label">
+            SOFTWARE<br>
+            SYSTEMS<br>
+            HARDWARE
+          </div>
+
+          <div class="stencil-coordinate">
+            42°26' N<br>
+            76°30' W
+          </div>
+
+          <span class="stencil-number">01</span>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>NEW JERSEY / ITHACA, NY</span>
+        <span>SOFTWARE · EMBEDDED · AI</span>
+        <a href="#projects">SCROLL TO EXPLORE ↓</a>
+      </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
 
       <div class="section-heading">
         <div>
-          <span class="section-kicker">01 / WHERE I'VE WORKED</span>
-          <h2>Experience<span>.</span></h2>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Things I've <em>built.</em></h2>
         </div>
 
-        <p class="section-description">
-          Research, engineering, and collaboration across
-          academic and technical environments.
+        <p class="section-note">
+          A collection of projects spanning intelligent systems,
+          embedded software, computer architecture, and hardware-aware engineering.
         </p>
       </div>
 
-      <div class="experience-list">
+      <div class="project-grid">
 
-        <article class="experience-item">
-          <div class="experience-date">
-            JUN 2026 — PRESENT
+        <!-- PROJECT 1 -->
+        <article class="project-card featured-project">
+
+          <div class="project-top">
+            <span class="project-number">01 / AI SYSTEMS</span>
+            <span class="project-arrow">↗</span>
           </div>
 
-          <div class="experience-main">
-            <div class="experience-title-row">
-              <div>
-                <h3>Research Intern</h3>
-                <p class="experience-organization">
-                  Cornell University <span>·</span> Weatherspoon Lab
-                </p>
-              </div>
+          <p class="project-org">CORNELL · WEATHERSPOON LAB · BURE</p>
 
-              <a class="experience-link"
-                 href="https://cornell.app.box.com/s/cuslkqxtrpujunqzuprk9xq8j71l8qar"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                View Research ↗
-              </a>
+          <h3>Multi-Agent Agricultural Research Platform</h3>
+
+          <p>
+            Designed and deployed a Python-based multi-agent platform
+            to help agricultural researchers access and analyze complex
+            datasets. Integrated natural language-to-SQL, machine
+            learning prediction, and retrieval-augmented generation
+            agents using LangGraph and MCP.
+          </p>
+
+          <div class="project-metrics">
+            <div>
+              <strong>61%</strong>
+              <span>RAG latency reduction</span>
             </div>
-
-            <p class="experience-description">
-              Contributing to research at the intersection of
-              artificial intelligence and agricultural data, working
-              with researchers to develop tools for accessing and
-              analyzing complex datasets.
-            </p>
-
-            <span class="experience-category">AI / RESEARCH</span>
+            <div>
+              <strong>45%</strong>
+              <span>ML inference reduction</span>
+            </div>
           </div>
+
+          <div class="project-tags">
+            <span>Python</span>
+            <span>LangChain</span>
+            <span>LangGraph</span>
+            <span>MCP</span>
+            <span>Kubernetes</span>
+            <span>AWS Bedrock</span>
+          </div>
+
+          <a class="project-link"
+             href="https://cornell.app.box.com/s/cuslkqxtrpujunqzuprk9xq8j71l8qar"
+             target="_blank"
+             rel="noopener noreferrer">
+            View Research ↗
+          </a>
+
         </article>
 
 
-        <article class="experience-item">
-          <div class="experience-date">
-            NOV 2025 — PRESENT
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+
+          <div class="project-top">
+            <span class="project-number">02 / EMBEDDED</span>
+            <span class="project-arrow">↗</span>
           </div>
 
-          <div class="experience-main">
-            <div class="experience-title-row">
-              <div>
-                <h3>Software / Embedded Team Member</h3>
-                <p class="experience-organization">
-                  Cornell Rocketry
-                </p>
-              </div>
+          <p class="project-org">CORNELL ROCKETRY</p>
 
-              <a class="experience-link"
-                 href="https://github.com/cornellrocketryteam/Software26-27"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                View Repository ↗
-              </a>
-            </div>
+          <h3>Flight Software & Embedded Systems</h3>
 
-            <p class="experience-description">
-              Collaborating with a multidisciplinary engineering team
-              to develop software for student rocketry projects,
-              contributing to software development, integration,
-              and testing.
-            </p>
+          <p>
+            Developing C++ and Rust flight software for Raspberry Pi
+            and Pico platforms. Working on sensor integration,
+            flight-state logic, real-time control loops, and wireless
+            payload communication through UART framing.
+          </p>
 
-            <span class="experience-category">EMBEDDED / ENGINEERING</span>
+          <div class="project-tags">
+            <span>C++</span>
+            <span>Rust</span>
+            <span>Raspberry Pi</span>
+            <span>I2C / SPI</span>
+            <span>UART</span>
+            <span>HIL Testing</span>
           </div>
+
+          <a class="project-link"
+             href="https://github.com/cornellrocketryteam/Software26-27"
+             target="_blank"
+             rel="noopener noreferrer">
+            View Repository ↗
+          </a>
+
         </article>
 
 
-        <article class="experience-item">
-          <div class="experience-date">
-            JUL 2024 — AUG 2024
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+
+          <div class="project-top">
+            <span class="project-number">03 / COMPUTER ARCHITECTURE</span>
+            <span class="project-arrow">↗</span>
           </div>
 
-          <div class="experience-main">
-            <div class="experience-title-row">
-              <div>
-                <h3>Research Intern</h3>
-                <p class="experience-organization">
-                  Rutgers University <span>·</span> WINLAB
-                </p>
-              </div>
+          <p class="project-org">CORNELL ECE · PROCESSOR LAB</p>
 
-              <a class="experience-link"
-                 href="https://www.cosmos-lab.org/wiki/public/summer/2024/rpv"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                View Research ↗
-              </a>
+          <h3>Programmable RISC-V Processor</h3>
+
+          <p>
+            Designed and implemented a programmable TinyRV1 processor
+            using Verilog, developing datapath and control logic to
+            execute RISC-V assembly programs. Also built and verified
+            FPGA-based digital systems.
+          </p>
+
+          <div class="project-tags">
+            <span>Verilog</span>
+            <span>RISC-V</span>
+            <span>FPGA</span>
+            <span>Digital Logic</span>
+            <span>FSMs</span>
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 4 -->
+        <article class="project-card">
+
+          <div class="project-top">
+            <span class="project-number">04 / NETWORKING</span>
+            <span class="project-arrow">↗</span>
+          </div>
+
+          <p class="project-org">RUTGERS · WINLAB</p>
+
+          <h3>Remote Piloting & Network Performance</h3>
+
+          <p>
+            Developed a Raspberry Pi-based remote-piloting interface
+            for experimental vehicle platforms. Investigated network
+            routing, VLAN connectivity, and traffic to troubleshoot
+            communication and evaluate system performance.
+          </p>
+
+          <div class="project-tags">
+            <span>Python</span>
+            <span>React</span>
+            <span>OpenCV</span>
+            <span>TCP / UDP</span>
+            <span>Raspberry Pi</span>
+          </div>
+
+          <a class="project-link"
+             href="https://www.cosmos-lab.org/wiki/public/summer/2024/rpv"
+             target="_blank"
+             rel="noopener noreferrer">
+            View Research ↗
+          </a>
+
+        </article>
+
+
+        <!-- PROJECT 5 -->
+        <article class="project-card">
+
+          <div class="project-top">
+            <span class="project-number">05 / EDGE AI</span>
+            <span class="project-arrow">↗</span>
+          </div>
+
+          <p class="project-org">NJ GOVERNOR'S STEM SCHOLARS</p>
+
+          <h3>Roadside Deer Detection</h3>
+
+          <p>
+            Developed a YOLO-based computer vision model using a
+            dataset of approximately 700 images. Deployed and tested
+            the model on Raspberry Pi with camera and LED integration
+            for roadside deer detection.
+          </p>
+
+          <div class="project-metrics">
+            <div>
+              <strong>88.2%</strong>
+              <span>Recall</span>
             </div>
-
-            <p class="experience-description">
-              Participated in wireless networking research focused
-              on experimental systems, remote-piloting applications,
-              and network performance.
-            </p>
-
-            <span class="experience-category">NETWORKING / RESEARCH</span>
+            <div>
+              <strong>74.9%</strong>
+              <span>Precision</span>
+            </div>
           </div>
+
+          <div class="project-tags">
+            <span>Python</span>
+            <span>YOLO</span>
+            <span>Roboflow</span>
+            <span>Computer Vision</span>
+            <span>Raspberry Pi</span>
+          </div>
+
         </article>
 
       </div>
     </section>
 
 
-    <!-- PROJECTS -->
-    <section class="section projects-section" id="projects">
+    <!-- EXPERIENCE -->
+    <section class="section experience-section" id="experience">
 
       <div class="section-heading">
         <div>
-          <span class="section-kicker">02 / THINGS I'VE BUILT</span>
-          <h2>Selected Projects<span>.</span></h2>
+          <p class="eyebrow">THE PATH SO FAR</p>
+          <h2>Experience & <em>engineering.</em></h2>
         </div>
-
-        <p class="section-description">
-          A collection of technical projects spanning
-          software, hardware, and intelligent systems.
-        </p>
       </div>
 
+      <div class="experience-list">
 
-      <div class="project-grid">
+        <!-- WEATHERSPOON -->
+        <article class="experience-item">
 
-        <!-- SECURESAFE -->
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-number">01 / HARDWARE &amp; SOFTWARE</span>
-            <span class="project-arrow">↗</span>
+          <div class="experience-date">
+            JUN 2026 — PRESENT
           </div>
 
-          <div class="project-content">
-            <h3>SecureSafe</h3>
+          <div class="experience-details">
 
-            <p class="project-description">
-              Built a two-factor authentication door-access system
-              integrating fingerprint recognition and email-based
-              PIN verification. Developed the Python backend and
-              web application, connecting authentication services
-              with Raspberry Pi hardware.
+            <p class="experience-company">
+              CORNELL UNIVERSITY · WEATHERSPOON LAB
             </p>
 
-            <div class="project-metrics">
-              <div class="metric">
-                <strong>2FA</strong>
-                <span>Authentication system</span>
-              </div>
+            <h3>Research Intern — Agentic AI & Infrastructure</h3>
 
-              <div class="metric">
-                <strong>UART</strong>
-                <span>Fingerprint integration</span>
-              </div>
+            <p>
+              Building a multi-agent agricultural research platform
+              integrating natural language-to-SQL, machine learning
+              prediction, and RAG pipelines using Python, LangChain,
+              LangGraph, and MCP. Deployed and integrated agents
+              within Docker/Kubernetes environments on AWS.
+            </p>
+
+            <p>
+              Developed an automated CI/CD data-validation agent
+              to detect missing days, duplicate timestamps, and
+              schema inconsistencies before dataset uploads.
+              Optimized RAG retrieval latency by 61% and ML
+              inference latency by 45%.
+            </p>
+
+            <div class="experience-tags">
+              <span>Python</span>
+              <span>LangGraph</span>
+              <span>MCP</span>
+              <span>RAG</span>
+              <span>AWS</span>
+              <span>Docker</span>
+              <span>Kubernetes</span>
+              <span>CI/CD</span>
             </div>
 
-            <div class="project-tags">
-              <span>Python</span>
-              <span>Flask</span>
+            <a class="experience-link"
+               href="https://cornell.app.box.com/s/cuslkqxtrpujunqzuprk9xq8j71l8qar"
+               target="_blank"
+               rel="noopener noreferrer">
+              View Research ↗
+            </a>
+
+          </div>
+
+          <span class="experience-category">AI / RESEARCH</span>
+
+        </article>
+
+
+        <!-- CORNELL ROCKETRY -->
+        <article class="experience-item">
+
+          <div class="experience-date">
+            NOV 2025 — PRESENT
+          </div>
+
+          <div class="experience-details">
+
+            <p class="experience-company">CORNELL ROCKETRY</p>
+
+            <h3>Software / Embedded Team Member</h3>
+
+            <p>
+              Developing C++ and Rust flight software for Raspberry Pi
+              and Pico platforms, implementing sensor interfaces over
+              I2C and SPI, flight-state logic, and real-time control
+              loops for rocket avionics.
+            </p>
+
+            <p>
+              Integrating UART-based wireless telemetry and payload
+              communication, while debugging hardware/software
+              interactions through serial logs, register inspection,
+              unit testing, integration testing, and HIL testing.
+            </p>
+
+            <div class="experience-tags">
+              <span>C++</span>
+              <span>Rust</span>
               <span>Raspberry Pi</span>
-              <span>Firebase</span>
+              <span>I2C / SPI</span>
               <span>UART</span>
-              <span>SMTP</span>
+              <span>HIL Testing</span>
             </div>
+
+            <a class="experience-link"
+               href="https://github.com/cornellrocketryteam/Software26-27"
+               target="_blank"
+               rel="noopener noreferrer">
+              View Repository ↗
+            </a>
+
           </div>
 
-          <a class="project-link"
-             href="https://github.com/nanvenk01/Secure-Safe"
-             target="_blank"
-             rel="noopener noreferrer">
-            View Project ↗
-          </a>
+          <span class="experience-category">EMBEDDED / ENGINEERING</span>
+
         </article>
 
 
-        <!-- SENTI NEWS -->
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-number">02 / NATURAL LANGUAGE PROCESSING</span>
-            <span class="project-arrow">↗</span>
+        <!-- PROCESSOR LAB -->
+        <article class="experience-item">
+
+          <div class="experience-date">
+            SEP 2026 — DEC 2026
           </div>
 
-          <div class="project-content">
-            <h3>Senti-News</h3>
+          <div class="experience-details">
 
-            <p class="project-description">
-              Developed a news-analysis application with a Python
-              Flask backend and REST APIs, integrating NLP libraries
-              to process news articles and generate sentiment
-              and subjectivity insights.
+            <p class="experience-company">
+              CORNELL UNIVERSITY · ECE
             </p>
 
-            <div class="project-metrics">
-              <div class="metric">
-                <strong>BERT</strong>
-                <span>Language model</span>
-              </div>
+            <h3>Processor Design & Digital Logic Lab</h3>
 
-              <div class="metric">
-                <strong>NLP</strong>
-                <span>Sentiment analysis</span>
-              </div>
-            </div>
-
-            <div class="project-tags">
-              <span>Python</span>
-              <span>Flask</span>
-              <span>BERT</span>
-              <span>spaCy</span>
-              <span>TextBlob</span>
-              <span>REST APIs</span>
-            </div>
-          </div>
-
-          <a class="project-link"
-             href="https://github.com/nanvenk01/senti-news"
-             target="_blank"
-             rel="noopener noreferrer">
-            View Project ↗
-          </a>
-        </article>
-
-
-        <!-- TINY RV -->
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-number">03 / DIGITAL DESIGN</span>
-            <span class="project-arrow">↗</span>
-          </div>
-
-          <div class="project-content">
-            <h3>TinyRV1 Programmable RISC-V Processor</h3>
-
-            <p class="project-description">
-              Designed and implemented components of a programmable
-              RISC-V processor using Verilog, exploring processor
-              architecture, digital logic, and hardware implementation.
+            <p>
+              Designed a programmable TinyRV1 RISC-V processor
+              using Verilog, implementing datapath and control
+              logic to execute assembly instructions. Developed
+              and verified FPGA-based digital systems through
+              simulation and hardware debugging.
             </p>
 
-            <div class="project-metrics">
-              <div class="metric">
-                <strong>RISC-V</strong>
-                <span>Processor architecture</span>
-              </div>
-
-              <div class="metric">
-                <strong>FPGA</strong>
-                <span>Hardware implementation</span>
-              </div>
-            </div>
-
-            <div class="project-tags">
+            <div class="experience-tags">
               <span>Verilog</span>
               <span>RISC-V</span>
-              <span>Digital Logic</span>
               <span>FPGA</span>
-              <span>FSMs</span>
+              <span>Digital Logic</span>
+              <span>Hardware Debugging</span>
             </div>
+
           </div>
+
+          <span class="experience-category">HARDWARE</span>
+
         </article>
 
 
-        <!-- DEER DETECTION -->
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-number">04 / COMPUTER VISION</span>
-            <span class="project-arrow">↗</span>
+        <!-- RUTGERS -->
+        <article class="experience-item">
+
+          <div class="experience-date">
+            JUL 2024 — AUG 2024
           </div>
 
-          <div class="project-content">
-            <h3>Roadside Deer Detection</h3>
+          <div class="experience-details">
 
-            <p class="project-description">
-              Developed a computer vision-based roadside deer
-              detection project through the NJ Governor's STEM
-              Scholars program, using object detection to identify
-              deer in road environments.
+            <p class="experience-company">
+              RUTGERS UNIVERSITY · WINLAB
             </p>
 
-            <div class="project-metrics">
-              <div class="metric">
-                <strong>88.2%</strong>
-                <span>Recall</span>
-              </div>
+            <h3>Research Intern</h3>
 
-              <div class="metric">
-                <strong>74.9%</strong>
-                <span>Precision</span>
-              </div>
-            </div>
+            <p>
+              Developed a Raspberry Pi-based remote-piloting
+              interface for experimental Ackermann and Mecanum
+              vehicle platforms using Python, React, and OpenCV.
+            </p>
 
-            <div class="project-tags">
+            <p>
+              Investigated network performance and hardware/software
+              integration, troubleshooting routing, VLAN connectivity,
+              and TCP/UDP communication to evaluate latency and
+              reliability across experimental systems.
+            </p>
+
+            <div class="experience-tags">
               <span>Python</span>
-              <span>YOLO</span>
-              <span>Roboflow</span>
+              <span>React</span>
+              <span>OpenCV</span>
+              <span>TCP / UDP</span>
               <span>Raspberry Pi</span>
-              <span>Computer Vision</span>
+              <span>Networking</span>
             </div>
+
+            <a class="experience-link"
+               href="https://www.cosmos-lab.org/wiki/public/summer/2024/rpv"
+               target="_blank"
+               rel="noopener noreferrer">
+              View Research ↗
+            </a>
+
           </div>
+
+          <span class="experience-category">NETWORKING / RESEARCH</span>
+
         </article>
 
       </div>
@@ -415,122 +547,179 @@
 
       <div class="section-heading">
         <div>
-          <span class="section-kicker">03 / A LITTLE ABOUT ME</span>
-          <h2>Beyond the code<span>.</span></h2>
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curiosity is the <em>starting point.</em></h2>
         </div>
       </div>
 
       <div class="about-grid">
 
         <div class="about-intro">
+
           <h3>
-            Curious about how things work —
-            and how to make them work better.
+            Interested in how things work — and how to make them work better.
           </h3>
 
           <p>
-            I'm a Computer Science student at Cornell University
-            with interests spanning software engineering,
-            embedded systems, artificial intelligence,
-            and infrastructure.
+            I'm pursuing a B.S. in Computer Science at Cornell
+            University's College of Engineering. My interests
+            span software engineering, embedded systems,
+            artificial intelligence, and infrastructure.
           </p>
 
           <p>
             I enjoy working across the stack, from low-level
-            hardware interactions to distributed software systems,
-            and learning by building things that solve real problems.
+            hardware interactions and digital logic to distributed
+            software systems and AI-powered applications.
           </p>
+
+          <p>
+            Outside of engineering, I'm part of Cornell Anjali
+            Dance Team, where I contribute to public relations
+            and compete in the South Asian classical circuit.
+          </p>
+
         </div>
 
 
         <div class="about-details">
 
+          <!-- EDUCATION -->
           <div class="about-block">
-            <span class="about-label">EDUCATION</span>
+
+            <p class="eyebrow">EDUCATION</p>
 
             <div class="education-entry">
-              <div>
-                <h4>Cornell University</h4>
-                <p>B.S. Computer Science · College of Engineering</p>
-                <span>Expected May 2028</span>
-              </div>
-
-              <strong>3.55 GPA</strong>
+              <h4>Cornell University</h4>
+              <p>B.S. Computer Science · College of Engineering</p>
+              <p>Expected May 2028</p>
             </div>
 
             <div class="education-entry">
-              <div>
-                <h4>Middlesex College</h4>
-                <p>A.S. Mathematics</p>
-                <span>August 2025</span>
-              </div>
-
-              <strong>3.94 GPA</strong>
+              <h4>Middlesex College</h4>
+              <p>A.S. Mathematics</p>
+              <p>August 2025</p>
             </div>
+
           </div>
 
 
+          <!-- TOOLKIT -->
           <div class="about-block">
-            <span class="about-label">TECHNICAL TOOLKIT</span>
+
+            <p class="eyebrow">TECHNICAL TOOLKIT</p>
 
             <div class="toolkit-group">
-              <h4>Languages</h4>
-              <p>Python, C++, Rust, Java, Verilog, C, RISC-V Assembly</p>
+              <h4>Programming & Development</h4>
+              <p>
+                Python, Java, JavaScript, C++, Rust, C, Bash,
+                SQL, HTML, CSS, RISC-V Assembly
+              </p>
             </div>
 
             <div class="toolkit-group">
-              <h4>Embedded &amp; Hardware</h4>
-              <p>Raspberry Pi, I2C, SPI, UART, Sensor Integration, HIL Testing</p>
+              <h4>AI, ML & Automation</h4>
+              <p>
+                Machine Learning, Generative AI, RAG,
+                Multi-Agent Systems, LangChain, LangGraph,
+                MCP, PyTorch, scikit-learn, NumPy, Pandas,
+                OpenCV, Data Validation, Data Preprocessing
+              </p>
             </div>
 
             <div class="toolkit-group">
-              <h4>Systems &amp; Infrastructure</h4>
-              <p>Linux, Git, CI/CD, Docker, Kubernetes, AWS</p>
+              <h4>Embedded & Hardware</h4>
+              <p>
+                Raspberry Pi, Raspberry Pi Pico, Arduino,
+                Verilog, FPGA, I2C, SPI, UART, Sensor Integration,
+                Firmware Development, Unit Testing,
+                Integration Testing, HIL Testing
+              </p>
             </div>
+
+            <div class="toolkit-group">
+              <h4>Cloud & Infrastructure</h4>
+              <p>
+                AWS, Docker, Kubernetes, Linux, IaC,
+                CI/CD, Git, Flask, Node.js, React,
+                REST APIs, TCP/IP, UDP, Ethernet
+              </p>
+            </div>
+
           </div>
 
 
+          <!-- RECOGNITION -->
           <div class="about-block">
-            <span class="about-label">CERTIFICATIONS &amp; RECOGNITION</span>
+
+            <p class="eyebrow">CERTIFICATIONS & RECOGNITION</p>
 
             <div class="recognition-entry">
-              <span>AWS Certified AI Practitioner</span>
-              <span>2026</span>
+              <h4>AWS Certified AI Practitioner</h4>
+              <p>2026</p>
             </div>
 
             <div class="recognition-entry">
-              <span>NCWIT NJ National Certificate of Distinction</span>
-              <span>2022</span>
+              <h4>NCWIT NJ National Certificate of Distinction</h4>
+              <p>2022</p>
             </div>
+
+            <div class="recognition-entry">
+              <h4>NJ State FBLA — 3rd Place, Cybersecurity</h4>
+              <p>2023</p>
+            </div>
+
           </div>
 
         </div>
+
       </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact-section">
+
+      <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
+
+      <h2>Let's build something <em>meaningful.</em></h2>
+
+      <div class="contact-actions">
+        <a href="mailto:nanvenk25@gmail.com" class="button button-primary">
+          Email me ↗
+        </a>
+
+        <a href="https://www.linkedin.com/in/nandini-v"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-link">
+          LinkedIn ↗
+        </a>
+
+        <a href="https://github.com/nanvenk01"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-link">
+          GitHub ↗
+        </a>
+      </div>
+
     </section>
 
   </main>
 
 
-  <!-- FOOTER -->
   <footer class="footer">
-    <a href="#home" class="footer-logo">NV<span>.</span></a>
 
-    <span class="footer-copy">
-      © 2026 NANDINI VENKATESH
-    </span>
+    <span>© 2026 NANDINI VENKATESH</span>
 
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/nandini-v"
-         target="_blank"
-         rel="noopener noreferrer">
-        LinkedIn ↗
-      </a>
+    <span>DESIGNED & BUILT WITH INTENTION.</span>
 
-      <a href="mailto:nanvenk25@gmail.com">
-        Email ↗
-      </a>
-    </div>
+    <a href="#home">BACK TO TOP ↑</a>
+
   </footer>
+
+</div>
 
 </body>
 </html>
