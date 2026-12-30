@@ -1,511 +1,545 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#a8bca9">
   <meta name="description" content="Nandini Venkatesh — Cornell Computer Science student focused on embedded systems, AI infrastructure, and software engineering.">
   <title>Nandini Venkatesh — Computer Science @ Cornell</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <header class="topbar">
-    <a class="wordmark" href="#home" aria-label="Nandini Venkatesh home">NV<span>.</span></a>
+<div class="site-shell">
 
-    <nav class="main-nav" aria-label="Main navigation">
+  <!-- NAVIGATION -->
+  <header class="topbar">
+    <a class="wordmark" href="#home">NV<span>.</span></a>
+
+    <nav aria-label="Main navigation">
+      <a href="#work">Projects</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
       <a href="#about">About</a>
-      <a href="#skills">Technical Skills</a>
-      <a class="nav-contact" href="https://www.linkedin.com/in/nandini-v" target="_blank" rel="noopener noreferrer">Get in touch <span>↗</span></a>
+      <a class="nav-contact" href="mailto:nanvenk25@gmail.com">Get in touch ↗</a>
     </nav>
   </header>
 
-  <main id="home">
+  <main>
+
     <!-- HERO -->
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">CORNELL UNIVERSITY · COMPUTER SCIENCE</p>
-        <h1>Building at the intersection of <span>software</span> &amp; <span>systems.</span></h1>
-        <p class="hero-description">
-          I'm Nandini — a computer science student interested in embedded engineering,
-          AI infrastructure, and the systems that connect software to the real world.
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          COMPUTER SCIENCE @ CORNELL UNIVERSITY
+        </p>
+
+        <h1>
+          Building at the<br>
+          <em>intersection</em> of<br>
+          software & systems.
+        </h1>
+
+        <p class="hero-intro">
+          I'm Nandini — a computer science student interested in embedded
+          engineering, AI infrastructure, and the systems that connect
+          software to the real world.
         </p>
 
         <div class="hero-actions">
-          <a class="button button-light" href="#projects">Explore my work <span>↓</span></a>
-          <a class="text-link" href="https://www.linkedin.com/in/nandini-v" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
-        </div>
-
-        <div class="hero-meta">
-          <span>NEW JERSEY</span>
-          <span class="meta-dot"></span>
-          <span>ITHACA, NY</span>
+          <a class="button button-primary" href="#work">Explore my work ↓</a>
+          <a class="text-link" href="mailto:nanvenk25@gmail.com">Let's connect ↗</a>
         </div>
       </div>
 
-      <div class="hero-aside" aria-label="Systems, software, engineering">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="orbit orbit-three"></div>
-        <div class="orbit-center">
-          <span>NV</span>
+      <div class="hero-aside">
+        <div class="orbit-card">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit-core">NV</div>
+
+          <span class="orbit-label label-top">SOFTWARE</span>
+          <span class="orbit-label label-right">SYSTEMS</span>
+          <span class="orbit-label label-bottom">HARDWARE</span>
+          <span class="orbit-label label-left">AI / ML</span>
         </div>
-        <span class="orbit-label orbit-label-top">SYSTEMS</span>
-        <span class="orbit-label orbit-label-right">SOFTWARE</span>
-        <span class="orbit-label orbit-label-bottom">ENGINEERING</span>
-        <span class="orbit-node node-one"></span>
-        <span class="orbit-node node-two"></span>
-        <span class="orbit-node node-three"></span>
+
+        <p class="hero-note">
+          <span>01 / 03</span> Curious by nature. Engineer by practice.
+        </p>
+      </div>
+
+      <div class="hero-bottom">
+        <span>BASED IN NEW JERSEY · STUDYING IN ITHACA, NY</span>
+        <a href="#work">SCROLL TO EXPLORE ↓</a>
       </div>
     </section>
 
+
     <!-- PROJECTS -->
-    <section class="section projects-section" id="projects">
+    <section class="section work-section" id="work">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">SELECTED WORK</p>
-          <h2>Projects<span class="heading-period">.</span></h2>
+          <p class="eyebrow">SELECTED PROJECTS</p>
+          <h2>Things I've <em>built.</em></h2>
         </div>
-        <p class="section-intro">
-          A collection of things I've built across software, machine learning,
-          and computer engineering.
+
+        <p class="section-note">
+          A collection of projects spanning secure applications,
+          intelligent systems, computer architecture, and edge AI.
         </p>
       </div>
 
       <div class="project-grid">
-        <!-- SecureSafe -->
+
+        <!-- SECURESAFE -->
         <article class="project-card">
-          <div class="project-art art-safe" aria-label="SecureSafe security interface illustration">
+          <div class="project-top">
+            <span class="project-index">01 / SECURITY & SOFTWARE</span>
+            <span class="project-arrow">↗</span>
+          </div>
+
+          <div class="project-art art-safe">
             <div class="safe-grid"></div>
-            <div class="safe-panel">
-              <div class="safe-panel-top">
-                <span class="safe-brand-mark">S</span>
-                <span class="safe-status"><i></i> SECURE SESSION</span>
-              </div>
-              <div class="safe-lock">
-                <div class="lock-shackle"></div>
-                <div class="lock-body"><span>✓</span></div>
-              </div>
-              <div class="safe-lines">
-                <span></span><span></span><span></span>
-              </div>
-              <div class="safe-panel-bottom">
-                <span>IDENTITY VERIFIED</span>
-                <span>02FA / ACTIVE</span>
+            <div class="safe-lock">
+              <div class="lock-shackle"></div>
+              <div class="lock-body">
+                <span>✓</span>
               </div>
             </div>
-            <span class="art-side-label">AUTHENTICATION SYSTEM</span>
+            <span class="safe-label">TWO-FACTOR AUTHENTICATION</span>
+            <span class="safe-status">SYSTEM SECURE</span>
           </div>
 
-          <div class="project-info">
-            <div class="project-title-row">
-              <h3>SecureSafe</h3>
-              <span class="project-number">01</span>
-            </div>
+          <div class="project-body">
+            <p class="project-kicker">SENIOR CAPSTONE PROJECT</p>
+            <h3>SecureSafe</h3>
+
             <p>
-              A two-factor authentication system combining fingerprint recognition
-              and randomly generated PINs. Built a web interface for security logs,
-              fingerprint account management, and PIN delivery through SMTP.
+              Developed a two-factor authentication system using fingerprint
+              verification and randomly generated PINs, hosted on a Raspberry Pi.
+              Built a web application for monitoring security logs, managing
+              fingerprints, and enabling PIN generation through an SMTP server.
             </p>
-            <div class="tag-list">
-              <span>Python</span><span>Flask</span><span>Raspberry Pi</span>
-              <span>Linux</span><span>Firebase</span>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>Raspberry Pi</span>
+              <span>Firebase</span>
+              <span>Linux</span>
             </div>
-            <a class="project-link" href="https://github.com/archisaarora/SecureSafe" target="_blank" rel="noopener noreferrer">View repository <span>↗</span></a>
+
+            <a class="card-link" href="https://github.com/archisaarora/SecureSafe/tree/main" target="_blank" rel="noreferrer">
+              View project ↗
+            </a>
           </div>
         </article>
 
-        <!-- Senti-News -->
+
+        <!-- SENTI-NEWS -->
         <article class="project-card">
-          <div class="project-art art-senti" aria-label="Senti-News sentiment analysis dashboard illustration">
+          <div class="project-top">
+            <span class="project-index">02 / AI & NLP</span>
+            <span class="project-arrow">↗</span>
+          </div>
+
+          <div class="project-art art-senti">
             <div class="news-window">
-              <div class="news-window-bar">
-                <div class="window-dots"><i></i><i></i><i></i></div>
-                <span>SENTI / NEWS ANALYSIS</span>
+              <div class="news-header">
+                <span></span><span></span><span></span>
+                <b>SENTI / NEWS</b>
               </div>
-              <div class="news-window-content">
-                <div class="news-heading">
-                  <span class="news-kicker">ARTICLE INSIGHTS</span>
-                  <span class="news-score">+0.82</span>
+
+              <div class="news-content">
+                <div class="news-lines">
+                  <i></i><i></i><i></i>
                 </div>
-                <div class="news-headline-lines"><i></i><i></i><i></i></div>
-                <div class="sentiment-block">
-                  <div class="sentiment-label"><span>POSITIVE</span><b>82%</b></div>
-                  <div class="sentiment-track"><i class="positive-bar"></i></div>
-                </div>
-                <div class="sentiment-block">
-                  <div class="sentiment-label"><span>NEUTRAL</span><b>13%</b></div>
-                  <div class="sentiment-track"><i class="neutral-bar"></i></div>
-                </div>
-                <div class="sentiment-block">
-                  <div class="sentiment-label"><span>NEGATIVE</span><b>05%</b></div>
-                  <div class="sentiment-track"><i class="negative-bar"></i></div>
+
+                <div class="sentiment-bars">
+                  <div><span>POSITIVE</span><b class="positive"></b></div>
+                  <div><span>NEUTRAL</span><b class="neutral"></b></div>
+                  <div><span>NEGATIVE</span><b class="negative"></b></div>
                 </div>
               </div>
             </div>
-            <span class="art-side-label">NLP / SENTIMENT</span>
+
+            <span class="senti-label">NATURAL LANGUAGE PROCESSING</span>
           </div>
 
-          <div class="project-info">
-            <div class="project-title-row">
-              <h3>Senti-News</h3>
-              <span class="project-number">02</span>
-            </div>
+          <div class="project-body">
+            <p class="project-kicker">BLOOMBERG MENTORSHIP PROGRAM</p>
+            <h3>Senti-News</h3>
+
             <p>
-              A news analysis application that evaluates sentiment, subjectivity,
-              and potential bias in user-submitted text and news articles, with
-              article discovery by keyword and category.
+              Created a news analysis application using natural language
+              processing to evaluate sentiment, polarity, subjectivity,
+              and potential bias in user inputs and news articles.
+              Included article search by keyword and category.
             </p>
-            <div class="tag-list">
-              <span>Python</span><span>Flask</span><span>TextBlob</span>
-              <span>Flair</span><span>Matplotlib</span><span>APIs</span>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>NLP</span>
+              <span>TextBlob</span>
+              <span>Flair</span>
+              <span>APIs</span>
             </div>
-            <a class="project-link" href="https://github.com/nishia1/senti-news" target="_blank" rel="noopener noreferrer">View repository <span>↗</span></a>
+
+            <a class="card-link" href="https://github.com/nishia1/senti-news" target="_blank" rel="noreferrer">
+              View project ↗
+            </a>
           </div>
         </article>
 
-        <!-- TinyRV1 -->
+
+        <!-- TINYRV1 -->
         <article class="project-card">
-          <div class="project-art art-chip" aria-label="TinyRV1 processor chip illustration">
-            <div class="chip-circuit circuit-left"></div>
-            <div class="chip-circuit circuit-right"></div>
-            <div class="chip-circuit circuit-top"></div>
-            <div class="chip-circuit circuit-bottom"></div>
-            <div class="processor-chip">
-              <div class="chip-pins chip-pins-top"></div>
-              <div class="chip-pins chip-pins-bottom"></div>
-              <div class="chip-pins chip-pins-left"></div>
-              <div class="chip-pins chip-pins-right"></div>
-              <span class="chip-label">TINY</span>
-              <strong>RV1</strong>
-              <span class="chip-subtitle">PROCESSOR CORE</span>
-            </div>
-            <span class="chip-code chip-code-one">ALU</span>
-            <span class="chip-code chip-code-two">CTRL</span>
-            <span class="chip-code chip-code-three">REG</span>
-            <span class="art-side-label">DIGITAL LOGIC</span>
+          <div class="project-top">
+            <span class="project-index">03 / COMPUTER ARCHITECTURE</span>
+            <span class="project-arrow">↗</span>
           </div>
 
-          <div class="project-info">
-            <div class="project-title-row">
-              <h3>TinyRV1 Programmable Processor</h3>
-              <span class="project-number">03</span>
+          <div class="project-art art-chip">
+            <div class="chip">
+              <span>RISC-V</span>
+              <b>CPU</b>
+              <small>DATAPATH · CONTROL · FSM</small>
             </div>
+
+            <div class="chip-trace trace-one"></div>
+            <div class="chip-trace trace-two"></div>
+            <div class="chip-trace trace-three"></div>
+            <div class="chip-trace trace-four"></div>
+          </div>
+
+          <div class="project-body">
+            <p class="project-kicker">CORNELL ECE 2300 · PROCESSOR LAB</p>
+            <h3>TinyRV1 Programmable Processor</h3>
+
             <p>
-              Designed a programmable RISC-V processor in Verilog, implementing
-              datapath and control logic to execute TinyRV1 assembly instructions.
-              Explored processor architecture, digital logic, and hardware verification.
+              Designed and implemented a programmable processor in Verilog,
+              developing datapath and control logic to execute TinyRV1
+              assembly programs. Also built and verified FPGA-based
+              digital systems.
             </p>
-            <div class="tag-list">
-              <span>Verilog</span><span>RISC-V</span><span>FPGA</span>
+
+            <div class="tags">
+              <span>Verilog</span>
+              <span>RISC-V</span>
+              <span>FPGA</span>
               <span>Digital Logic</span>
+              <span>FSMs</span>
             </div>
           </div>
         </article>
 
-        <!-- Deer Detection -->
+
+        <!-- ROADSIDE DEER DETECTION -->
         <article class="project-card">
-          <div class="project-art art-vision" aria-label="Roadside deer detection camera-feed illustration">
-            <div class="vision-sky"></div>
-            <div class="vision-ground"></div>
-            <div class="vision-road"></div>
-            <div class="vision-tree tree-one"></div>
-            <div class="vision-tree tree-two"></div>
-            <div class="deer-shape">
-              <span class="deer-body"></span>
-              <span class="deer-neck"></span>
-              <span class="deer-head"></span>
-              <span class="deer-leg leg-one"></span>
-              <span class="deer-leg leg-two"></span>
-              <span class="deer-leg leg-three"></span>
-              <span class="deer-leg leg-four"></span>
-              <span class="deer-antler"></span>
-            </div>
-            <div class="detection-box">
-              <span>DEER · 88.2%</span>
-            </div>
-            <div class="vision-camera-label"><i></i> LIVE CAMERA FEED</div>
-            <span class="art-side-label">COMPUTER VISION</span>
+          <div class="project-top">
+            <span class="project-index">04 / EDGE AI & COMPUTER VISION</span>
+            <span class="project-arrow">↗</span>
           </div>
 
-          <div class="project-info">
-            <div class="project-title-row">
-              <h3>Roadside Deer Detection</h3>
-              <span class="project-number">04</span>
+          <div class="project-art art-vision">
+            <div class="vision-frame">
+              <span>CAMERA / LIVE FEED</span>
+              <div class="deer-shape">♞</div>
+              <div class="detection-box"></div>
+              <div class="vision-caption">DEER DETECTED</div>
             </div>
+            <span class="vision-side-label">EDGE INFERENCE</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-kicker">NJ GOVERNOR'S STEM SCHOLARS</p>
+            <h3>Roadside Deer Detection</h3>
+
             <p>
-              Trained a YOLO-based object detection model on approximately 700 images
-              and deployed it on a Raspberry Pi with camera and LED feedback to detect
-              deer near roadways. Achieved 88.2% recall and 74.9% precision.
+              Developed a YOLO-based computer vision model in Python
+              using a dataset of approximately 700 images for roadside
+              deer detection. Deployed and tested the system on Raspberry Pi,
+              integrating a camera and LEDs for detection feedback.
             </p>
-            <div class="tag-list">
-              <span>Python</span><span>YOLO</span><span>Roboflow</span>
-              <span>Raspberry Pi</span><span>Computer Vision</span>
+
+            <p class="impact">88.2% recall <i>·</i> 74.9% precision</p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>YOLO</span>
+              <span>Roboflow</span>
+              <span>Raspberry Pi</span>
+              <span>Computer Vision</span>
             </div>
-            <p class="project-note">NJ Governor's STEM Scholars</p>
           </div>
         </article>
+
       </div>
     </section>
+
 
     <!-- EXPERIENCE -->
     <section class="section experience-section" id="experience">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">WHERE I'VE WORKED</p>
-          <h2>Experience<span class="heading-period">.</span></h2>
+          <p class="eyebrow">THE PATH SO FAR</p>
+          <h2>Experience & <em>engineering.</em></h2>
         </div>
-        <p class="section-intro">
-          Research and engineering experiences spanning agentic systems,
-          embedded software, and wireless networking.
+
+        <p class="section-note">
+          Research, engineering, and collaboration across software,
+          embedded systems, and infrastructure.
         </p>
       </div>
 
-      <div class="experience-list">
-        <article class="experience-item">
-          <div class="experience-date">JUN 2026 — PRESENT</div>
-          <div class="experience-main">
-            <div class="experience-title-line">
-              <div>
-                <h3>Systems &amp; Agentic AI Research Intern</h3>
-                <p class="experience-org">Cornell University · Weatherspoon Lab</p>
-              </div>
-              <a class="external-link" href="https://cornell.app.box.com/s/cuslkqxtrpujunqzuprk9" target="_blank" rel="noopener noreferrer" aria-label="View research project">↗</a>
+      <div class="timeline">
+
+        <!-- WEATHERSPOON -->
+        <article class="timeline-item">
+          <div class="timeline-date">JUN 2026 — PRESENT</div>
+
+          <div class="timeline-content">
+            <p class="timeline-org">CORNELL UNIVERSITY · WEATHERSPOON LAB</p>
+            <h3>BURE Research Intern — Systems & Agentic AI</h3>
+
+            <p>
+              Building a multi-agent AI platform for agricultural data research,
+              integrating natural-language SQL, machine learning prediction,
+              and retrieval-augmented generation. Developed an automated
+              data-validation pipeline to identify missing records, duplicate
+              timestamps, and schema issues. Deployed agent services using
+              Docker, Kubernetes, and AWS.
+            </p>
+
+            <p class="timeline-impact">
+              RAG latency reduced 61% · ML inference latency reduced 45%
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>LangChain</span>
+              <span>LangGraph</span>
+              <span>MCP</span>
+              <span>Kubernetes</span>
+              <span>AWS</span>
             </div>
-            <ul>
-              <li>Developing an agentic AI platform for agricultural data research, integrating natural-language-to-SQL, machine learning prediction, and retrieval-augmented generation agents.</li>
-              <li>Built an automated data validation workflow to identify missing days, duplicate timestamps, and schema issues before data upload.</li>
-              <li>Optimized agent workflows, reducing RAG response time by 61% and ML inference latency by 45%.</li>
-              <li>Presented the platform to Cornell research audiences and IBM researchers.</li>
-            </ul>
-            <div class="tag-list">
-              <span>Python</span><span>LangChain</span><span>LangGraph</span>
-              <span>MCP</span><span>Docker</span><span>Kubernetes</span><span>AWS</span>
-            </div>
+
+            <a class="card-link" href="https://cornell.app.box.com/s/cuslkqxtrpujunqzuprk9xq8j71l8qar" target="_blank" rel="noreferrer">
+              Research project ↗
+            </a>
           </div>
         </article>
 
-        <article class="experience-item">
-          <div class="experience-date">NOV 2025 — PRESENT</div>
-          <div class="experience-main">
-            <div class="experience-title-line">
-              <div>
-                <h3>Software Subteam Member</h3>
-                <p class="experience-org">Cornell Rocketry</p>
-              </div>
-              <a class="external-link" href="https://github.com/cornellrocketryteam/Software26-27" target="_blank" rel="noopener noreferrer" aria-label="View Cornell Rocketry repository">↗</a>
+
+        <!-- CORNELL ROCKETRY -->
+        <article class="timeline-item">
+          <div class="timeline-date">NOV 2025 — PRESENT</div>
+
+          <div class="timeline-content">
+            <p class="timeline-org">CORNELL ROCKETRY</p>
+            <h3>Software Subteam Member</h3>
+
+            <p>
+              Developing C++ and Rust embedded flight software for Raspberry Pi
+              and Pico platforms. Working on sensor integration, flight-state
+              logic, wireless communications, and payload UART framing.
+              Debugging and validating hardware/software behavior through
+              unit, integration, and hardware-in-the-loop testing.
+            </p>
+
+            <div class="tags">
+              <span>C++</span>
+              <span>Rust</span>
+              <span>Raspberry Pi</span>
+              <span>I2C / SPI</span>
+              <span>UART</span>
+              <span>HIL Testing</span>
             </div>
-            <ul>
-              <li>Developing C++ and Rust flight software for Raspberry Pi and microcontroller-based avionics systems.</li>
-              <li>Integrating sensors and implementing flight-state logic for real-time data collection and onboard decision-making.</li>
-              <li>Building wireless telemetry communication with UART framing for payload data transfer.</li>
-              <li>Supporting unit, integration, and hardware-in-the-loop testing to validate embedded software behavior.</li>
-            </ul>
-            <div class="tag-list">
-              <span>C++</span><span>Rust</span><span>Raspberry Pi</span>
-              <span>I2C / SPI</span><span>UART</span><span>HIL Testing</span>
-            </div>
+
+            <a class="card-link" href="https://github.com/cornellrocketryteam/Software26-27" target="_blank" rel="noreferrer">
+              Software repository ↗
+            </a>
           </div>
         </article>
 
-        <article class="experience-item">
-          <div class="experience-date">JUL 2024 — AUG 2024</div>
-          <div class="experience-main">
-            <div class="experience-title-line">
-              <div>
-                <h3>Research Intern</h3>
-                <p class="experience-org">Rutgers University · WINLAB</p>
-              </div>
-              <a class="external-link" href="https://www.cosmos-lab.org/wiki/public/summer/2024/rpv" target="_blank" rel="noopener noreferrer" aria-label="View WINLAB project">↗</a>
+
+        <!-- RUTGERS WINLAB -->
+        <article class="timeline-item">
+          <div class="timeline-date">JUL 2024 — AUG 2024</div>
+
+          <div class="timeline-content">
+            <p class="timeline-org">RUTGERS · WIRELESS INFORMATION NETWORK LABORATORY</p>
+            <h3>Research Intern</h3>
+
+            <p>
+              Developed a Raspberry Pi-based remote piloting interface for
+              Ackermann and Mecanum vehicle prototypes. Worked with Python,
+              React, and OpenCV while investigating network routing,
+              VLAN connectivity, and TCP/UDP traffic to evaluate
+              communication performance and latency.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>React</span>
+              <span>OpenCV</span>
+              <span>TCP / UDP</span>
+              <span>Raspberry Pi</span>
             </div>
-            <ul>
-              <li>Developed front-end and back-end components for remotely piloted Ackermann and Mecanum vehicles.</li>
-              <li>Evaluated driver effectiveness and remote connectivity across vehicle configurations.</li>
-              <li>Used VPN connectivity over a local virtual area network to achieve approximately 12–30 ms latency.</li>
-            </ul>
-            <div class="tag-list">
-              <span>Python</span><span>React</span><span>JavaScript</span>
-              <span>ZeroTier</span><span>Networking</span>
-            </div>
+
+            <a class="card-link" href="https://www.cosmos-lab.org/wiki/public/summer/2024/rpv" target="_blank" rel="noreferrer">
+              Research project ↗
+            </a>
           </div>
         </article>
+
       </div>
     </section>
+
 
     <!-- ABOUT -->
     <section class="section about-section" id="about">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">A LITTLE ABOUT ME</p>
-          <h2>Curiosity is the<br>starting point<span class="heading-period">.</span></h2>
-        </div>
-        <p class="section-intro">
-          I'm interested in understanding how things work — from the logic
-          inside a processor to the infrastructure behind intelligent systems.
-        </p>
-      </div>
-
       <div class="about-copy">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+        <h2>Curiosity is the<br><em>starting point.</em></h2>
+
         <p>
-          I'm a Computer Science student at Cornell University's College of Engineering.
-          I enjoy working across the software and hardware stack, whether that's building
-          embedded systems, experimenting with machine learning, or developing the
-          infrastructure that allows AI systems to work together.
+          I'm pursuing a B.S. in Computer Science at Cornell University's
+          College of Engineering. I enjoy understanding how things work
+          at every layer — from digital logic and embedded hardware to
+          distributed software and AI-powered systems.
         </p>
+
         <p>
-          I like projects that combine problem-solving with hands-on engineering,
-          and I'm always looking for opportunities to learn something new and
-          build something meaningful.
+          Outside of engineering, I'm part of Cornell Anjali Dance Team,
+          where I contribute to the team's public relations and compete
+          in the South Asian classical circuit.
         </p>
       </div>
 
-      <div class="education-block">
-        <div class="subsection-heading">
-          <p class="eyebrow">EDUCATION</p>
-          <h3>Where I've learned.</h3>
+
+      <div class="about-details">
+
+        <div class="detail-block">
+          <p class="detail-label">EDUCATION</p>
+
+          <h3>Cornell University</h3>
+          <p>B.S. Computer Science · Expected May 2028</p>
+
+          <div class="detail-rule"></div>
+
+          <h3>Middlesex College</h3>
+          <p>A.S. Mathematics · August 2025</p>
         </div>
 
-        <div class="education-list">
-          <article class="education-item">
-            <div class="education-topline">
-              <div>
-                <h4>Cornell University</h4>
-                <p class="education-degree">B.S. Computer Science · College of Engineering</p>
-              </div>
-              <span class="education-date">EXPECTED MAY 2028</span>
-            </div>
-            <p class="education-detail">
-              <strong>Coursework:</strong> Digital Logic &amp; Computer Organization,
-              Object-Oriented Programming &amp; Data Structures, Mathematical Foundations
-              of Computing, Introduction to Machine Learning.
-            </p>
-            <p class="education-detail">
-              <strong>Upcoming:</strong> Analysis of Algorithms, Embedded Systems,
-              Data Science for Engineers.
-            </p>
-          </article>
 
-          <article class="education-item">
-            <div class="education-topline">
-              <div>
-                <h4>Middlesex College</h4>
-                <p class="education-degree">A.S. Mathematics</p>
-              </div>
-              <span class="education-date">AUG 2025</span>
-            </div>
-            <p class="education-detail">
-              <strong>Coursework:</strong> Linear Algebra, Discrete Mathematics,
-              Differential Equations, Calculus III.
-            </p>
-          </article>
-        </div>
-      </div>
+        <div class="detail-block">
+          <p class="detail-label">TECHNICAL TOOLKIT</p>
 
-      <div class="recognition-block">
-        <div class="subsection-heading">
-          <p class="eyebrow">RECOGNITION</p>
-          <h3>A few milestones.</h3>
+          <p>
+            <b>Languages</b><br>
+            Python, C++, Rust, Java, C, Verilog, RISC-V Assembly, Bash
+          </p>
+
+          <p>
+            <b>AI & automation</b><br>
+            Machine Learning, RAG, LangChain, LangGraph, MCP,
+            PyTorch, scikit-learn, NumPy, Pandas, OpenCV
+          </p>
+
+          <p>
+            <b>Embedded & hardware</b><br>
+            Raspberry Pi, Pico, FPGA, I2C, SPI, UART,
+            Sensor Integration, HIL Testing
+          </p>
+
+          <p>
+            <b>Systems & infrastructure</b><br>
+            Linux, Git, CI/CD, Docker, Kubernetes, AWS,
+            TCP/IP, UDP, REST APIs
+          </p>
         </div>
 
-        <div class="recognition-list">
-          <div class="recognition-item">
-            <span class="recognition-year">2026</span>
-            <p>AWS Certified AI Practitioner</p>
-          </div>
-          <div class="recognition-item">
-            <span class="recognition-year">2023</span>
-            <p>NJ State FBLA — 3rd Place, Cybersecurity</p>
-          </div>
-          <div class="recognition-item">
-            <span class="recognition-year">2022</span>
-            <p>NCWIT New Jersey National Certificate of Distinction</p>
-          </div>
+
+        <div class="detail-block">
+          <p class="detail-label">LEADERSHIP & RECOGNITION</p>
+
+          <p>
+            <b>Cornell Anjali Dance Team</b> — Public Relations;
+            competition team member.
+          </p>
+
+          <p>
+            <b>AWS</b> — Certified AI Practitioner, 2026.
+          </p>
+
+          <p>
+            <b>NCWIT</b> — New Jersey National Certificate of Distinction, 2022.
+          </p>
+
+          <p>
+            <b>NJ State FBLA</b> — 3rd Place, Cybersecurity, 2023.
+          </p>
         </div>
+
       </div>
     </section>
 
-    <!-- TECHNICAL SKILLS -->
-    <section class="section skills-section" id="skills">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">WHAT I WORK WITH</p>
-          <h2>Technical Skills<span class="heading-period">.</span></h2>
-        </div>
-        <p class="section-intro">
-          Tools and technologies I've worked with across software,
-          embedded systems, AI, and infrastructure.
-        </p>
-      </div>
 
-      <div class="skills-grid">
-        <article class="skill-card">
-          <span class="skill-index">01</span>
-          <h3>Programming Languages</h3>
-          <p>Python, C++, Rust, Java, C, Verilog, RISC-V Assembly, JavaScript, HTML, CSS, Bash</p>
-        </article>
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
 
-        <article class="skill-card">
-          <span class="skill-index">02</span>
-          <h3>Embedded Systems &amp; Hardware</h3>
-          <p>Raspberry Pi, Raspberry Pi Pico, Arduino, FPGA, GPIO, I2C, SPI, UART, Sensor Integration, Driver Development</p>
-        </article>
+      <h2>Let's build<br><em>something meaningful.</em></h2>
 
-        <article class="skill-card">
-          <span class="skill-index">03</span>
-          <h3>AI / ML &amp; Data</h3>
-          <p>NumPy, Pandas, scikit-learn, PyTorch, OpenCV, YOLO, Flair, TextBlob, RAG</p>
-        </article>
+      <a class="button button-primary" href="mailto:nanvenk25@gmail.com">
+        Email me ↗
+      </a>
 
-        <article class="skill-card">
-          <span class="skill-index">04</span>
-          <h3>AI Systems &amp; Orchestration</h3>
-          <p>LangChain, LangGraph, MCP, A2A, Agentic AI</p>
-        </article>
-
-        <article class="skill-card">
-          <span class="skill-index">05</span>
-          <h3>Cloud &amp; Systems</h3>
-          <p>Linux, Git, CI/CD, Docker, Kubernetes, AWS, Infrastructure as Code</p>
-        </article>
-
-        <article class="skill-card">
-          <span class="skill-index">06</span>
-          <h3>Networking &amp; Testing</h3>
-          <p>TCP/IP, UDP, Ethernet, REST APIs, Unit Testing, Integration Testing, HIL Testing, Hardware Debugging</p>
-        </article>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/nandini-v" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/nanvenk01" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="mailto:nanvenk25@gmail.com">nanvenk25@gmail.com</a>
       </div>
     </section>
+
   </main>
 
-  <script>
-    (() => {
-      const elements = document.querySelectorAll(
-        '.section-heading, .project-card, .experience-item, .about-copy, .education-item, .recognition-item, .skill-card'
-      );
 
-      if (!('IntersectionObserver' in window)) {
-        elements.forEach((element) => element.classList.add('is-visible'));
-        return;
+  <footer>
+    <span>© 2026 NANDINI VENKATESH</span>
+    <span>DESIGNED & BUILT WITH INTENTION.</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+</div>
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
       }
+    });
+  }, { threshold: 0.12 });
 
-      elements.forEach((element) => element.classList.add('reveal'));
+  document.querySelectorAll(
+    '.project-card, .timeline-item, .about-copy, .detail-block'
+  ).forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+</script>
 
-      const observer = new IntersectionObserver((entries, currentObserver) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            currentObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-
-      elements.forEach((element) => observer.observe(element));
-    })();
-  </script>
 </body>
 </html>
