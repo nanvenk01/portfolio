@@ -9,6 +9,7 @@
   --accent-strong: #83b99d;
   --muted: #778078;
   --line: #dce1d9;
+
   --mono: "DM Mono", monospace;
   --sans: "DM Sans", sans-serif;
   --heading: "Manrope", sans-serif;
@@ -41,6 +42,7 @@ a {
   width: 100%;
   overflow: hidden;
 }
+
 
 /* NAVIGATION */
 
@@ -87,6 +89,7 @@ a {
   border: 1px solid rgba(23, 37, 31, 0.45);
   padding: 10px 16px;
 }
+
 
 /* HERO */
 
@@ -297,13 +300,10 @@ a {
   letter-spacing: 0.08em;
 }
 
-.hero-bottom a {
-  transition: color 0.2s ease;
-}
-
 .hero-bottom a:hover {
   color: var(--accent);
 }
+
 
 /* GENERAL SECTIONS */
 
@@ -337,6 +337,7 @@ a {
   font-size: 0.9rem;
   line-height: 1.8;
 }
+
 
 /* PROJECT GRID */
 
@@ -390,6 +391,7 @@ a {
   transform: translateY(-4px);
 }
 
+
 /* AI AGENT GRAPHIC */
 
 .art-ai {
@@ -412,7 +414,6 @@ a {
   place-items: center;
   font-family: var(--mono);
   font-size: 0.75rem;
-  font-weight: 500;
   box-shadow: 0 5px 15px rgba(40, 70, 55, 0.08);
 }
 
@@ -470,6 +471,7 @@ a {
   right: 24%;
   transform: rotate(-25deg);
 }
+
 
 /* ROCKETRY GRAPHIC */
 
@@ -548,6 +550,7 @@ a {
   bottom: 28px;
 }
 
+
 /* PROCESSOR GRAPHIC */
 
 .art-chip {
@@ -612,6 +615,7 @@ a {
   left: 18%;
 }
 
+
 /* NETWORK GRAPHIC */
 
 .art-network {
@@ -666,6 +670,7 @@ a {
   font-size: 0.65rem;
   color: #597a61;
 }
+
 
 /* DEER DETECTION GRAPHIC */
 
@@ -727,6 +732,7 @@ a {
   font-size: 0.56rem;
   letter-spacing: 0.1em;
 }
+
 
 /* PROJECT DETAILS */
 
@@ -807,6 +813,7 @@ a {
   letter-spacing: 0.08em;
   font-size: 0.5rem;
 }
+
 
 /* EXPERIENCE */
 
@@ -889,6 +896,7 @@ a {
   font-family: var(--mono);
   font-size: 0.55rem;
 }
+
 
 /* ABOUT AND EDUCATION */
 
@@ -974,6 +982,7 @@ a {
   border-bottom: none;
 }
 
+
 /* FOOTER */
 
 footer {
@@ -1002,6 +1011,7 @@ footer a:hover {
   color: var(--accent);
 }
 
+
 /* REVEAL ANIMATION */
 
 .reveal {
@@ -1014,6 +1024,7 @@ footer a:hover {
   opacity: 1;
   transform: translateY(0);
 }
+
 
 /* RESPONSIVE */
 
@@ -1051,6 +1062,7 @@ footer a:hover {
     max-width: 700px;
   }
 }
+
 
 @media (max-width: 680px) {
   .topbar {
@@ -1169,6 +1181,7 @@ footer a:hover {
     gap: 20px;
   }
 }
+
 
 /* REDUCED MOTION */
 
