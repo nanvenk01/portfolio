@@ -6,15 +6,20 @@
   <meta name="theme-color" content="#101820">
   <meta name="description" content="Nandini Venkatesh — Cornell Computer Science student focused on embedded systems, AI infrastructure, and software engineering.">
   <title>Nandini Venkatesh — Computer Science @ Cornell</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
 <div class="site-shell">
+
   <header class="topbar">
     <a class="wordmark" href="#home">NV<span>.</span></a>
+
     <nav aria-label="Main navigation">
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
@@ -24,14 +29,26 @@
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE @ CORNELL UNIVERSITY</p>
-        <h1>Building at the<br><em>intersection</em> of<br>software &amp; systems.</h1>
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          COMPUTER SCIENCE @ CORNELL UNIVERSITY
+        </p>
+
+        <h1>
+          Building at the<br>
+          <em>intersection</em> of<br>
+          software &amp; systems.
+        </h1>
+
         <p class="hero-intro">
           I'm Nandini — a computer science student interested in embedded engineering,
           AI infrastructure, and the systems that connect software to the real world.
         </p>
+
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore my work ↓</a>
           <a class="text-link" href="mailto:nanvenk25@gmail.com">Let's connect ↗</a>
@@ -43,12 +60,17 @@
           <div class="orbit orbit-one"></div>
           <div class="orbit orbit-two"></div>
           <div class="orbit-core">NV</div>
+
           <span class="orbit-label label-top">SOFTWARE</span>
           <span class="orbit-label label-right">SYSTEMS</span>
           <span class="orbit-label label-bottom">HARDWARE</span>
           <span class="orbit-label label-left">AI / ML</span>
         </div>
-        <p class="hero-note"><span>01 / 03</span> Curious by nature. Engineer by practice.</p>
+
+        <p class="hero-note">
+          <span>01 / 03</span>
+          Curious by nature. Engineer by practice.
+        </p>
       </div>
 
       <div class="hero-bottom">
@@ -57,12 +79,15 @@
       </div>
     </section>
 
+
+    <!-- PROJECTS -->
     <section class="section work-section" id="work">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">SELECTED PROJECTS &amp; EXPERIENCE</p>
-          <h2>Things I've <em>worked on.</em></h2>
+          <p class="eyebrow">SELECTED PROJECTS</p>
+          <h2>Things I've <em>built.</em></h2>
         </div>
+
         <p class="section-note">
           A selection of projects spanning intelligent systems, embedded software,
           and hardware-aware engineering.
@@ -91,12 +116,17 @@
           <div class="project-body">
             <p class="project-kicker">CORNELL · WEATHERSPOON LAB · BURE</p>
             <h3>Multi-agent AI research platform</h3>
+
             <p>
               Designed and deployed a Python-based multi-agent platform for agricultural
               data research, integrating natural language-to-SQL, machine learning
               prediction, and retrieval-augmented generation.
             </p>
-            <p class="impact">RAG latency ↓ 61% <i>·</i> ML inference latency ↓ 45%</p>
+
+            <p class="impact">
+              RAG latency ↓ 61% <i>·</i> ML inference latency ↓ 45%
+            </p>
+
             <div class="skill-bar">
               <span class="skill-label">BUILT WITH</span>
               <span>Python</span>
@@ -108,6 +138,7 @@
             </div>
           </div>
         </article>
+
 
         <!-- PROJECT 2: CORNELL ROCKETRY -->
         <article class="project-card">
@@ -127,12 +158,19 @@
           <div class="project-body">
             <p class="project-kicker">CORNELL ROCKETRY</p>
             <h3>Flight software &amp; embedded systems</h3>
+
             <p>
               Developing C++ and Rust firmware for Raspberry Pi flight computers,
               including flight-state logic, real-time control loops, sensor drivers,
               and payload telemetry.
             </p>
-            <a class="card-link" href="https://github.com/cornellrocketryteam/Software26-27" target="_blank" rel="noreferrer">Software repository ↗</a>
+
+            <a class="card-link"
+               href="https://github.com/cornellrocketryteam/Software26-27"
+               target="_blank" rel="noreferrer">
+              Software repository ↗
+            </a>
+
             <div class="skill-bar">
               <span class="skill-label">BUILT WITH</span>
               <span>C++</span>
@@ -144,6 +182,7 @@
             </div>
           </div>
         </article>
+
 
         <!-- PROJECT 3: PROCESSOR LAB -->
         <article class="project-card">
@@ -166,11 +205,13 @@
           <div class="project-body">
             <p class="project-kicker">CORNELL ECE 2300 · PROCESSOR LAB</p>
             <h3>Programmable RISC-V processor</h3>
+
             <p>
               Designed and implemented a programmable processor in Verilog,
               developing datapath and control logic to execute TinyRV1 assembly
               programs. Also built and verified FPGA-based digital systems.
             </p>
+
             <div class="skill-bar">
               <span class="skill-label">BUILT WITH</span>
               <span>Verilog</span>
@@ -181,6 +222,7 @@
             </div>
           </div>
         </article>
+
 
         <!-- PROJECT 4: RUTGERS WINLAB -->
         <article class="project-card">
@@ -200,12 +242,19 @@
           <div class="project-body">
             <p class="project-kicker">RUTGERS WINLAB · RESEARCH INTERN</p>
             <h3>Remote piloting &amp; network performance</h3>
+
             <p>
               Built a Raspberry Pi-based remote piloting interface and investigated
               routing, VLAN connectivity, and network traffic to troubleshoot
               communication and evaluate latency.
             </p>
-            <a class="card-link" href="https://www.cosmos-lab.org/wiki/public/summer/2024/rpv" target="_blank" rel="noreferrer">Research project ↗</a>
+
+            <a class="card-link"
+               href="https://www.cosmos-lab.org/wiki/public/summer/2024/rpv"
+               target="_blank" rel="noreferrer">
+              Research project ↗
+            </a>
+
             <div class="skill-bar">
               <span class="skill-label">BUILT WITH</span>
               <span>Python</span>
@@ -216,6 +265,7 @@
             </div>
           </div>
         </article>
+
 
         <!-- PROJECT 5: DEER DETECTION -->
         <article class="project-card">
@@ -236,11 +286,14 @@
           <div class="project-body">
             <p class="project-kicker">NJ GOVERNOR'S STEM SCHOLARS</p>
             <h3>Roadside deer detection</h3>
+
             <p>
               Deployed and tested a YOLO-based computer vision model on Raspberry Pi,
               integrating a camera and LEDs for edge-based deer detection on roadways.
             </p>
+
             <p class="impact">88.2% recall <i>·</i> 74.9% precision</p>
+
             <div class="skill-bar">
               <span class="skill-label">BUILT WITH</span>
               <span>Python</span>
@@ -255,6 +308,8 @@
       </div>
     </section>
 
+
+    <!-- EXPERIENCE -->
     <section class="section experience-section" id="experience">
       <div class="section-heading">
         <div>
@@ -267,14 +322,17 @@
 
         <article class="timeline-item">
           <div class="timeline-date">JUN 2026 — PRESENT</div>
+
           <div class="timeline-content">
             <p class="timeline-org">CORNELL UNIVERSITY · WEATHERSPOON LAB</p>
-            <h3>BURE Research Intern — Systems &amp; Agentic AI</h3>
+            <h3>Systems &amp; Agentic AI Research Intern</h3>
+
             <p>
               Building a multi-agent platform for agricultural data research and an
               automated data-validation pipeline. Working with agent orchestration,
               cloud deployment, and data-quality investigation.
             </p>
+
             <div class="tags">
               <span>AI agents</span>
               <span>Python</span>
@@ -287,9 +345,11 @@
 
         <article class="timeline-item">
           <div class="timeline-date">NOV 2025 — PRESENT</div>
+
           <div class="timeline-content">
             <p class="timeline-org">CORNELL ROCKETRY</p>
             <h3>Software Subteam Member</h3>
+
             <p>
               Developing embedded flight software, sensor drivers, and UART telemetry;
               debugging and validating hardware/software behavior through unit,
@@ -300,9 +360,11 @@
 
         <article class="timeline-item">
           <div class="timeline-date">SEP 2026 — DEC 2026</div>
+
           <div class="timeline-content">
             <p class="timeline-org">CORNELL ECE 2300</p>
             <h3>Processor Design &amp; Digital Logic Lab</h3>
+
             <p>
               Designed a programmable TinyRV1 processor and FPGA-based digital systems
               using Verilog, simulation, and hardware debugging.
@@ -312,9 +374,11 @@
 
         <article class="timeline-item">
           <div class="timeline-date">JUL 2024 — AUG 2024</div>
+
           <div class="timeline-content">
             <p class="timeline-org">RUTGERS WIRELESS INFORMATION NETWORK LABORATORY</p>
             <h3>Research Intern</h3>
+
             <p>
               Built a remote piloting interface and evaluated network performance and
               hardware/software integration for Ackermann and Mecanum vehicle prototypes.
@@ -325,10 +389,14 @@
       </div>
     </section>
 
+
+    <!-- ABOUT / EDUCATION -->
     <section class="section about-section" id="about">
+
       <div class="about-copy">
         <p class="eyebrow">TECHNICAL BACKGROUND</p>
         <h2>Curiosity is the<br>starting point.</h2>
+
         <p>
           I'm pursuing a B.S. in Computer Science at Cornell University's College of
           Engineering. I enjoy understanding how things work at every layer — from
@@ -372,43 +440,63 @@
           </p>
         </div>
 
+
         <!-- TECHNICAL TOOLKIT -->
         <div class="detail-block">
           <p class="detail-label">TECHNICAL TOOLKIT</p>
+
           <p>
             <b>Languages</b><br>
             Python, C++, Rust, Java, Verilog, RISC-V Assembly
           </p>
+
           <p>
             <b>Embedded &amp; testing</b><br>
             Raspberry Pi, I2C, SPI, UART, FPGA, sensor integration, HIL testing
           </p>
+
           <p>
             <b>Systems &amp; automation</b><br>
             Linux, Git, CI/CD, Docker, Kubernetes, AWS, TCP/IP, UDP
           </p>
         </div>
 
+
         <!-- RECOGNITION -->
         <div class="detail-block recognition-block">
           <p class="detail-label">CERTIFICATIONS &amp; RECOGNITION</p>
-          <p><b>AWS</b> — Certified AI Practitioner, 2026.</p>
-          <p><b>NCWIT</b> — New Jersey National Certificate of Distinction, 2022.</p>
+
+          <p>
+            <b>AWS</b> — Certified AI Practitioner, 2026.
+          </p>
+
+          <p>
+            <b>NCWIT</b> — New Jersey National Certificate of Distinction, 2022.
+          </p>
         </div>
 
       </div>
     </section>
+
   </main>
 
+
+  <!-- FOOTER -->
   <footer>
     <span>© 2026 NANDINI VENKATESH</span>
+
     <div class="footer-links">
-      <a href="https://www.linkedin.com/in/nandini-v" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
+      <a href="https://www.linkedin.com/in/nandini-v"
+         target="_blank" rel="noreferrer">LINKEDIN ↗</a>
+
       <a href="mailto:nanvenk25@gmail.com">EMAIL ↗</a>
     </div>
+
     <a href="#home">BACK TO TOP ↑</a>
   </footer>
+
 </div>
+
 
 <script>
   const observer = new IntersectionObserver(entries => {
@@ -427,5 +515,6 @@
     observer.observe(el);
   });
 </script>
+
 </body>
 </html>
